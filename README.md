@@ -1,4 +1,5 @@
 # norm_fix
+![42](https://img.shields.io/badge/42-1337-black)
 
 Fix most 42 Norm errors in your `.c` and `.h` files with one command, then see the errors you still need to fix yourself.
 
